@@ -37,7 +37,7 @@ app.get('/api/citas', async (req, res) => {
         const calendar = google.calendar({ version: 'v3', auth });
         
         // REEMPLAZA ESTO: Pon el ID de tu calendario (tu email o el ID que copiaste)
-        const calendarId = 'TU_EMAIL_AQUI@gmail.com'; 
+        const calendarId = '4b8c9076db332561333d8feb4de76d05416dfcf7cd9eed5f384a99d0332e33b4@group.calendar.google.com'; 
 
         const response = await calendar.events.list({
             calendarId: calendarId,
